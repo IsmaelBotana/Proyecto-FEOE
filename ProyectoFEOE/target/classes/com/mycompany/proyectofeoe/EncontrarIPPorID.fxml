@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectofeoe.EncontrarIPPorIDController">
+   <children>
+      <Label layoutX="212.0" layoutY="14.0" text="Encontrar IP por ID">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="DEFAULT" />
+         </cursor>
+      </Label>
+       <Button id="flechaDeVueltaEncontrarIPPorID" fx:id="flechaDeVueltaEncontrarIPPorID" layoutX="17.0" layoutY="20.0" mnemonicParsing="false" onAction="#onVolverClicked" prefHeight="38.0" prefWidth="50.0" rotate="180.0" style="-fx-background-radius: 50; -fx-background-color: #DBC12C;" text="↪" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <TextField id="inputTextEncontrarIPPorID" fx:id="inputTextEncontrarIPPorID" layoutX="67.0" layoutY="105.0" prefHeight="48.0" prefWidth="343.0" promptText="Intoduzca el ID para la busqueda" style="-fx-background-radius: 50 10 10 50;">
+         <font>
+            <Font name="Serif Regular" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </TextField>
+       <Button id="inputButtonEncontrarIPPorID" fx:id="inputButtonEncontrarIPPorID" layoutX="426.0" layoutY="105.0" mnemonicParsing="false" onAction="#onBuscarClicked" prefHeight="48.0" prefWidth="94.0" style="-fx-background-color: #2C3DDB; -fx-background-radius: 10 50 50 10;" text="Buscar" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="18.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label id="resultadoDeBusquedaEncontrarIPPorID" fx:id="resultadoDeBusquedaEncontrarIPPorID" layoutX="67.0" layoutY="200.0" prefHeight="17.0" prefWidth="453.0" textFill="#909090">
+         <cursor>
+            <Cursor fx:constant="DEFAULT" />
+         </cursor></Label>
+   </children>
+</AnchorPane>

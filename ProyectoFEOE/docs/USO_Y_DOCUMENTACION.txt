@@ -1,0 +1,47 @@
+ProyectoFEOE - Documentación y Manual de Uso
+
+1. Resumen
+Este proyecto es una pequeña aplicación JavaFX para gestionar una lista de IPs
+y un historial de MACs. Incluye utilidades de acceso a base de datos (Postgres).
+
+2. Arquitectura
+- App.java: entrada JavaFX y cambio de escenas.
+- controllers: controladores JavaFX en src/main/java/com/mycompany/proyectofeoe/*.java
+- operaciones.java: utilidades CRUD y helpers para DB.
+- DBConnector.java: conexión JDBC (configurable por variables de entorno).
+
+3. Requisitos
+- Java 11+
+- PostgreSQL o contenedor Docker con Postgres
+- Maven
+
+4. Configuración
+Configurar variables de entorno si no usas los valores por defecto:
+- DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASS
+Opcional: DB_SCHEMA si quieres otro schema en lugar de infoip.
+
+5. Script de prueba
+Usar ScriptParaLaBaseDeDatos/script_updated.sql para crear esquema y datos de
+prueba (40 filas en cada tabla). Ejecutar con psql o desde Docker.
+
+6. Ejecutar la aplicación
+Con Maven:
+ mvn clean javafx:run
+
+7. Tests automatizados
+Incluidos en src/test/java. Ejecutar:
+ mvn test
+
+8. Notas de uso
+- En la UI, el segundo campo se guardará en 'descripcion' si existe; si la tabla
+  tiene columna 'mac' y el texto parece una MAC válida, también se guardará en mac.
+- Si la tabla exige mac NOT NULL y el usuario no la proporciona, la app genera
+  una MAC aleatoria para evitar errores.
+
+9. Limitaciones
+- Validación de IPv6 no implementada (solo IPv4).
+- El script automático de creación de tablas falla si el usuario DB no tiene
+  permisos DDL; en ese caso ejecutar manualmente el script_updated.sql.
+
+10. Contacto
+Para dudas técnicas, revisar el código en src/ y abrir issues.

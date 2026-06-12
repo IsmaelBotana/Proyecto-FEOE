@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectofeoe.MenuController">
+   <children>
+      <Label id="titulo" layoutX="186.0" layoutY="14.0" prefHeight="45.0" prefWidth="229.0" text="Gestor infoip">
+         <font>
+            <Font name="Serif Bold" size="40.0" />
+         </font>
+      </Label>
+      <GridPane id="tablaGrid" layoutX="42.0" layoutY="75.0" prefHeight="251.0" prefWidth="517.0">
+        <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Button id="boton1" fx:id="boton1" mnemonicParsing="false" onAction="#entrarEnInsertarIP" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #DBC12C;" text="Insertar IP" textFill="WHITE">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button id="boton4" fx:id="boton4" layoutX="10.0" layoutY="178.0" mnemonicParsing="false" onAction="#entrarEnBorrarIPPorID" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #DBC12C;" stylesheets="@Estilo.css" text="Borrar IP por ID" textFill="WHITE" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+            </Button>
+            <Button id="boton7" fx:id="boton7" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#entrarEnElegirTabla" prefHeight="77.0" prefWidth="345.0" style="-fx-background-color: #2CDBA7;" stylesheets="@Estilo.css" text="Elegir tabla" textFill="WHITE" GridPane.columnSpan="3" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="6.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="30.0" />
+               </font>
+            </Button>
+            <Button id="boton2" fx:id="boton2" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#entrarEnEncontrarIPPorID" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #DBC12C;" stylesheets="@Estilo.css" text="Encontrar IP por ID" textFill="WHITE" GridPane.columnIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+            </Button>
+            <Button id="boton5" fx:id="boton5" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#entrarEnListaDeTodosLosIPs" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #2C3DDB;" stylesheets="@Estilo.css" text="Listar todos los IPs" textFill="WHITE" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+            </Button>
+            <Button id="boton3" fx:id="boton3" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#entrarEnActualizarIPPorID" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #2C3DDB;" stylesheets="@Estilo.css" text="Actualizar IP por ID" textFill="WHITE" GridPane.columnIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+            </Button>
+            <Button id="boton6" fx:id="boton6" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#entrarEnBuscarIPPorPatron" prefHeight="83.0" prefWidth="173.0" style="-fx-background-color: #2C3DDB;" stylesheets="@Estilo.css" text="Buscar IP por patron" textFill="WHITE" GridPane.columnIndex="2" GridPane.rowIndex="1">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold Italic" size="15.0" />
+               </font>
+            </Button>
+            <Button id="boton8" fx:id="boton8" layoutX="10.0" layoutY="11.0" mnemonicParsing="false" onAction="#salirDelPrograma" prefHeight="77.0" prefWidth="159.0" style="-fx-background-color: #DB3F2C;" stylesheets="@Estilo.css" text="Salir del programa" textAlignment="CENTER" textFill="WHITE" wrapText="true" GridPane.columnIndex="2" GridPane.rowIndex="2">
+               <GridPane.margin>
+                  <Insets bottom="3.0" left="3.0" right="3.0" top="6.0" />
+               </GridPane.margin>
+               <font>
+                  <Font name="Serif Bold" size="15.0" />
+               </font>
+            </Button>
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

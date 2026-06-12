@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectofeoe.ActualizarIPPorIDController">
+   <children>
+      <Label layoutX="211.0" layoutY="14.0" text="Actualizar IP por ID">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+      </Label>
+      <TextField id="IDAActualizarActualizarIPPorID" fx:id="IDAActualizarActualizarIPPorID" layoutX="140.0" layoutY="100.0" prefHeight="25.0" prefWidth="247.0" promptText="Campo obligatorio">
+         <font>
+            <Font name="Serif Regular" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </TextField>
+      <TextField id="nuevaIPActualizarIPPorID" fx:id="nuevaIPActualizarIPPorID" layoutX="140.0" layoutY="140.0" prefHeight="25.0" prefWidth="247.0" promptText="Campo opcional">
+         <font>
+            <Font name="Serif Regular" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </TextField>
+      <TextField id="nuevaDescripcionActualizarIPPorID" fx:id="nuevaDescripcionActualizarIPPorID" layoutX="140.0" layoutY="180.0" prefHeight="25.0" prefWidth="247.0" promptText="Campo opcional">
+         <font>
+            <Font name="Serif Regular" size="12.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor>
+      </TextField>
+      <Label layoutX="30.0" layoutY="100.0" text="ID a actualizar:">
+         <font>
+            <Font name="Serif Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="30.0" layoutY="140.0" text="Nueva IP:">
+         <font>
+            <Font name="Serif Bold" size="12.0" />
+         </font>
+      </Label>
+      <Label layoutX="30.0" layoutY="180.0" text="Nueva Descripción:">
+         <font>
+            <Font name="Serif Bold" size="12.0" />
+         </font>
+      </Label>
+       <Button id="flechaDeVueltaActualizarIPPorID" fx:id="flechaDeVueltaActualizarIPPorID" layoutX="17.0" layoutY="20.0" mnemonicParsing="false" onAction="#onVolverClicked" prefHeight="38.0" prefWidth="50.0" rotate="180.0" style="-fx-background-radius: 50; -fx-background-color: #DBC12C;" text="↪" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+       <Button id="buttonActualizarIPPorID" fx:id="buttonActualizarIPPorID" layoutX="456.0" layoutY="137.0" mnemonicParsing="false" onAction="#onActualizarClicked" style="-fx-background-color: #2C3DDB;" text="Actualizar" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="18.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label id="numFilasActualizadasActualizarIPPorID" fx:id="numFilasActualizadasActualizarIPPorID" layoutX="145.0" layoutY="319.0" prefHeight="37.0" prefWidth="311.0" text="Filas actualizadas: 0">
+         <font>
+            <Font size="23.0" />
+         </font>
+      </Label>
+      <Label id="resultadoDeBusquedaActualizarIPPorID" fx:id="resultadoDeBusquedaEncontrarIPPorID" layoutX="67.0" layoutY="248.0" prefHeight="17.0" prefWidth="453.0" textFill="#909090" />
+   </children>
+</AnchorPane>

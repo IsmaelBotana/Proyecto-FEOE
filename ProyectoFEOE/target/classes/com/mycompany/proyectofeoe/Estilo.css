@@ -1,0 +1,51 @@
+#boton1{
+  -fx-background-color: #DBC12C;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton2{
+  -fx-background-color: #DBC12C;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton4{
+  -fx-background-color: #DBC12C;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton3{
+  -fx-background-color: #2C3DDB;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton5{
+  -fx-background-color: #2C3DDB;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton6{
+  -fx-background-color: #2C3DDB;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton7{
+  -fx-background-color: #2CDBA7;
+  -fx-text-fill: #FFFFFF;
+}
+
+#boton8{
+  -fx-background-color: #DB3F2C;
+  -fx-text-fill: #FFFFFF;
+}
+
+.button {
+    -fx-cursor: HAND;
+}
+
+.button:hover{
+  -fx-background-color: #D9D9D9;
+}
+
+.button:pressed{
+  -fx-text-fill: #FFF582;
+}

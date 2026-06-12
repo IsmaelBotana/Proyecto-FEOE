@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectofeoe.ListarTodosLosIPsController">
+   <children>
+      <TableView id="tableView" fx:id="tableView" layoutX="70.0" layoutY="60.0" prefHeight="280.0" prefWidth="460.0" AnchorPane.bottomAnchor="60.0" AnchorPane.leftAnchor="70.0" AnchorPane.rightAnchor="70.0" AnchorPane.topAnchor="60.0" />
+      <Button id="flechaDeVueltaListaDeTodosLosIPs" fx:id="flechaDeVueltaListaDeTodosLosIPs" layoutX="17.0" layoutY="20.0" mnemonicParsing="false" onAction="#onVolverClicked" prefHeight="38.0" prefWidth="50.0" rotate="180.0" style="-fx-background-radius: 50; -fx-background-color: #DBC12C;" text="↪" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+       <Label layoutX="210.0" layoutY="14.0" text="Lista de todos los IPs">
+          <font>
+             <Font name="Serif Bold" size="20.0" />
+          </font>
+       </Label>
+       <Label fx:id="statusLabel" layoutX="70.0" layoutY="44.0" text="" />
+   </children>
+</AnchorPane>

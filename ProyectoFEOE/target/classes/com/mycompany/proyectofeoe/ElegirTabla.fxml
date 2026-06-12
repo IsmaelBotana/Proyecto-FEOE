@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.proyectofeoe.ElegirTablaController">
+   <children>
+      <Label layoutX="262.0" layoutY="14.0" text="Elegir tabla">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+      </Label>
+       <Button id="flechaDeVueltaElegirTabla" fx:id="flechaDeVueltaElegirTabla" layoutX="17.0" layoutY="20.0" mnemonicParsing="false" onAction="#onVolverClicked" prefHeight="38.0" prefWidth="50.0" rotate="180.0" style="-fx-background-radius: 50; -fx-background-color: #DBC12C;" text="↪" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="20.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+       <Button id="listaIPElegirTabla" fx:id="listaIPElegirTabla" layoutX="42.0" layoutY="123.0" mnemonicParsing="false" onAction="#onListaIPClicked" prefHeight="59.0" prefWidth="541.0" style="-fx-background-color: #2C3DDB;" text="Lista IP" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="25.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+       <Button id="historialMacElegirTabla" fx:id="historialMacElegirTabla" layoutX="42.0" layoutY="212.0" mnemonicParsing="false" onAction="#onHistorialMacClicked" prefHeight="59.0" prefWidth="541.0" style="-fx-background-color: #DBC12C;" text="Historial MAC" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="25.0" />
+         </font>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>
